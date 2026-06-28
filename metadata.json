@@ -1,0 +1,6 @@
+{
+  "name": "Instant 3D",
+  "description": "3D printing social feed and order management system with custom quotes, tracking, and admin CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
